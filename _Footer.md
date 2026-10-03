@@ -1,0 +1,1 @@
+[Window Organizer](https://github.com/roypadina/window-organizer) · MIT © Roy Padina · [Support on Ko-fi ☕](https://ko-fi.com/roypadina)

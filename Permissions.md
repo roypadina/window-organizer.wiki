@@ -1,0 +1,27 @@
+# Permissions
+
+## Accessibility
+
+**Needed for:** Minimize all windows, Close all windows. Quit and force quit work without it.
+
+macOS only lets apps read and change other apps' windows through the Accessibility API, and only with your permission.
+
+1. Menu bar icon → **Settings…** → **General**.
+2. Click **Request** (macOS shows its prompt) or **Open Settings**.
+3. In System Settings → Privacy & Security → **Accessibility**, turn on **Window Organizer**.
+
+The status in Settings → General updates when you come back to the app.
+
+## After an update
+
+Release builds are ad-hoc signed, so every new version has a new code signature and macOS may silently stop trusting the old grant: the switch still looks on, but minimize/close do nothing. Fix it by turning the switch off and on, or reset and grant again:
+
+```bash
+tccutil reset Accessibility com.padina.window-organizer
+```
+
+Then open Window Organizer and grant Accessibility again.
+
+## What it does not need
+
+No Screen Recording, no Automation (Apple Events), no network, no Full Disk Access.

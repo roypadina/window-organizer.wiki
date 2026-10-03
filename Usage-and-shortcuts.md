@@ -1,0 +1,48 @@
+# Usage and shortcuts
+
+Window Organizer lives in the menu bar. Every action works from a global shortcut (any app focused) or from the menu bar menu.
+
+## Default shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `⌃⌥⌘M` | Minimize all windows |
+| `⌃⌥⌘W` | Close all windows |
+| `⌃⌥⌘Q` | Quit apps |
+| `⌃⌥⌘⇧Q` | Force quit apps (asks first) |
+
+## Menu bar menu
+
+- **Minimize All Windows**, **Close All Windows**, **Quit Apps**
+- **Force Quit Apps…**
+- **Settings…**
+- **Quit Window Organizer**
+
+## Settings
+
+### Shortcuts
+
+One row per action: pick the key and toggle the modifiers (⌃ ⌥ ⇧ ⌘). A shortcut needs a key and at least one modifier; invalid combinations show **Invalid** and are not registered. Changes apply immediately.
+
+### Behavior
+
+- **Action scope**
+  - *Current visible context* (default): windows on the current Space and displays.
+  - *All Spaces and displays*: every window macOS exposes, best effort.
+- **Confirm before force quit**: on by default. Turning it off makes the force quit shortcut act instantly, so leave it on unless you are sure.
+
+### Apps
+
+Lists running apps with a rule per app:
+
+- **Default**: follow the built-in rules (see [FAQ → Which apps are targeted?](FAQ#which-apps-are-targeted)).
+- **Include**: always target this app, even if it is skipped by default (for example Finder).
+- **Exclude**: never touch this app.
+
+Rules are stored by bundle identifier, so they survive restarts of the app.
+
+### General
+
+- **Launch at Login**
+- **Accessibility**: current status, with **Request** / **Open Settings**.
+- Bundle identifier and the result of the last action.

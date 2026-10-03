@@ -1,0 +1,34 @@
+# Window Organizer
+
+**Clear the desk in one keystroke.** A small native macOS menu bar app that minimizes, closes, quits or force quits all your open apps and windows at once, from global shortcuts. It is not an app switcher.
+
+```bash
+brew install --cask roypadina/tap/window-organizer
+```
+
+## Pages
+
+- **[Installation](Installation)**: Homebrew, release zip, first launch (not notarized), upgrade, uninstall.
+- **[Usage and shortcuts](Usage-and-shortcuts)**: the four actions, default shortcuts, every Settings control.
+- **[Permissions](Permissions)**: Accessibility, what needs it, what to do after an update.
+- **[Troubleshooting](Troubleshooting)**: icon missing, shortcuts not firing, windows not minimizing.
+- **[FAQ](FAQ)**: which apps are targeted, Spaces, safety, save dialogs.
+- **[Building from source](Building-from-source)**: SwiftPM, tests, `package_app.sh`, signing, release zip.
+
+## Quick start
+
+1. Install with the command above and open **Window Organizer** from `/Applications`. A menu bar icon appears (no Dock icon).
+2. Grant **Accessibility**: menu bar icon → **Settings…** → **General** → **Request**. See [Permissions](Permissions).
+3. Press **⌃⌥⌘M** to minimize every window, **⌃⌥⌘W** to close them, **⌃⌥⌘Q** to quit apps, **⌃⌥⌘⇧Q** to force quit (asks first).
+4. Exclude apps you never want touched in **Settings… → Apps**.
+
+## What it does
+
+| Action | How | Needs Accessibility |
+|---|---|---|
+| Minimize all windows | Sets each window's minimized attribute | Yes |
+| Close all windows | Presses each window's close button; apps keep running | Yes |
+| Quit apps | Asks each app to quit normally (`NSRunningApplication.terminate`) | No |
+| Force quit apps | Terminates immediately (`forceTerminate`), after a confirmation | No |
+
+Requires **macOS 14 Sonoma or newer**. No network access, no analytics.
