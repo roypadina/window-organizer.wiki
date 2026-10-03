@@ -12,7 +12,6 @@
 
 - [Repo](https://github.com/roypadina/window-organizer)
 - [Releases](https://github.com/roypadina/window-organizer/releases)
-- [Support ☕](https://ko-fi.com/roypadina)
 
 ---
 
