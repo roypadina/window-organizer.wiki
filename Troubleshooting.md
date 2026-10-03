@@ -17,7 +17,7 @@
 ## A shortcut doesn't fire
 
 - Another app already registered the same combination. Pick a different one in **Settings → Shortcuts**.
-- The row shows **Invalid**: it needs a key and at least one modifier.
+- The recorder refused the keys: use ⌘, ⌃ or ⌥ with the key (F-keys work alone), and don't reuse another action's shortcut. On MacBooks, F-keys need Fn unless "Use F1, F2, etc. keys as standard function keys" is on.
 
 ## Quit leaves some apps open
 

@@ -18,7 +18,7 @@ brew install --cask roypadina/tap/window-organizer
 ## Quick start
 
 1. Install with the command above and open **Window Organizer** from `/Applications`. A menu bar icon appears (no Dock icon).
-2. Grant **Accessibility**: menu bar icon → **Settings…** → **General** → **Request**. See [Permissions](Permissions).
+2. Grant **Accessibility**: menu bar icon → **Settings…** → **General** → **Grant Access…**. See [Permissions](Permissions).
 3. Press **⌃⌥⌘M** to minimize every window, **⌃⌥⌘W** to close them, **⌃⌥⌘Q** to quit apps, **⌃⌥⌘⇧Q** to force quit (asks first).
 4. Exclude apps you never want touched in **Settings… → Apps**.
 

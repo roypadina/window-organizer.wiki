@@ -7,7 +7,7 @@
 macOS only lets apps read and change other apps' windows through the Accessibility API, and only with your permission.
 
 1. Menu bar icon → **Settings…** → **General**.
-2. Click **Request** (macOS shows its prompt) or **Open Settings**.
+2. Click **Grant Access…** (macOS shows its prompt and opens the Accessibility pane).
 3. In System Settings → Privacy & Security → **Accessibility**, turn on **Window Organizer**.
 
 The status in Settings → General updates when you come back to the app.

@@ -17,7 +17,7 @@ No. No thumbnails, no search, no focusing windows. It only minimizes, closes, qu
 ## Will it lose my unsaved work?
 
 - **Minimize / close / quit**: no. Close presses the window's own close button and quit is a normal quit, so apps show their usual save dialogs.
-- **Force quit**: yes, it can. That is why it asks for confirmation by default.
+- **Force quit**: yes, it can. That is why it always asks for confirmation first.
 
 ## Does it work across Spaces and displays?
 

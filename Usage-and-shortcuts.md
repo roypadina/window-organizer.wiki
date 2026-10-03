@@ -22,14 +22,14 @@ Window Organizer lives in the menu bar. Every action works from a global shortcu
 
 ### Shortcuts
 
-One row per action: pick the key and toggle the modifiers (⌃ ⌥ ⇧ ⌘). A shortcut needs a key and at least one modifier; invalid combinations show **Invalid** and are not registered. Changes apply immediately.
+One row per action. Click the shortcut, then press the new combination: any key (letters, digits, punctuation, arrows, Space, F-keys) with ⌘, ⌃ or ⌥; F-keys may be used alone. **Esc** cancels, **Delete** removes the shortcut. A combination already used by another action is refused. Global shortcuts are paused while recording, so the old combo doesn't fire. **Restore Defaults** brings back the four defaults.
 
 ### Behavior
 
 - **Action scope**
   - *Current visible context* (default): windows on the current Space and displays.
   - *All Spaces and displays*: every window macOS exposes, best effort.
-- **Confirm before force quit**: on by default. Turning it off makes the force quit shortcut act instantly, so leave it on unless you are sure.
+- Force Quit Apps always asks for confirmation.
 
 ### Apps
 
@@ -53,5 +53,5 @@ Rules are stored by bundle identifier, so they survive restarts of the app.
 ### General
 
 - **Launch at Login**
-- **Accessibility**: current status, with **Request** / **Open Settings**.
-- Bundle identifier and the result of the last action.
+- **Accessibility**: live status; **Grant Access…** when missing. It refreshes when you come back from System Settings.
+- **Last action**: the result of the last action.
