@@ -22,7 +22,7 @@ Window Organizer lives in the menu bar. Every action works from a global shortcu
 
 ### Shortcuts
 
-One row per action. Click the shortcut, then press the new combination: any key (letters, digits, punctuation, arrows, Space, F-keys) with ⌘, ⌃ or ⌥; F-keys may be used alone. **Esc** cancels, **Delete** removes the shortcut. A combination already used by another action is refused. Global shortcuts are paused while recording, so the old combo doesn't fire. **Restore Defaults** brings back the four defaults.
+One row per action. Click the shortcut, then press the new combination: any key (letters, digits, punctuation, arrows, Space, F-keys) with ⌘, ⌃ or ⌥; F-keys may be used alone. While recording, the modifiers you hold show up live (`⌃⌥…`). **Esc** cancels; **Delete** or the ⓧ button removes the shortcut. A combination already used by another action is refused. Global shortcuts are paused while recording, so the old combo doesn't fire. **Restore Defaults** brings back the four defaults. An orange ⚠︎ next to an action means macOS refused its shortcut because another app already owns it.
 
 ### Behavior
 
@@ -40,7 +40,7 @@ Lists running apps with their icon, whether the actions currently target them, a
 - **Developer**: *Apple* (`com.apple.*`) or *Third-party*.
 - **Status**: *Targeted* (the actions will hit it now), *Skipped*, or *Has a rule*.
 
-Filters combine; the footer shows how many of the running apps match.
+Filters combine; the footer shows how many of the running apps match. The list updates by itself as apps launch and quit.
 
 Rules:
 
@@ -53,5 +53,6 @@ Rules are stored by bundle identifier, so they survive restarts of the app.
 ### General
 
 - **Launch at Login**
-- **Accessibility**: live status; **Grant Access…** when missing. It refreshes when you come back from System Settings.
+- **Accessibility**: live status; **Grant Access…** when missing. It flips to Granted on its own a moment after you enable it in System Settings.
 - **Last action**: the result of the last action.
+- **About**: version, GitHub and Ko-fi links.
