@@ -35,7 +35,7 @@ Ad-hoc signing changes the code hash on every build, so macOS forgets the Access
 RELEASE=1 Scripts/package_app.sh
 ```
 
-Ad-hoc signs and writes `dist/Window-Organizer.zip` plus its SHA-256, the asset the Homebrew cask downloads.
+Signs the same way and writes `dist/Window-Organizer.zip` plus its SHA-256, the asset the Homebrew cask downloads.
 
 ## `swift run`
 

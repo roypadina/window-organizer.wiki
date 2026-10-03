@@ -14,7 +14,7 @@ Download `Window-Organizer.zip` from the [latest release](https://github.com/roy
 
 ## First launch (not notarized)
 
-The app is ad-hoc signed, not notarized, so macOS may block the first launch. Either:
+The app is self-signed, not notarized, so macOS may block the first launch. Either:
 
 - right-click `Window Organizer.app` in `/Applications` → **Open**, then **Open Anyway** in System Settings → Privacy & Security, or
 - clear the quarantine flag once:

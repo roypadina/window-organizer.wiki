@@ -29,7 +29,7 @@ No. It makes no network connections. Preferences stay in the defaults domain `co
 
 ## Why isn't it notarized?
 
-Notarization needs a paid Apple Developer account. The app is open source and ad-hoc signed; see [Installation → First launch](Installation#first-launch-not-notarized).
+Notarization needs a paid Apple Developer account. The app is open source and self-signed; see [Installation → First launch](Installation#first-launch-not-notarized).
 
 ## Can I automate it?
 

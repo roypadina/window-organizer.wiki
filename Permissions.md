@@ -14,7 +14,7 @@ The status in Settings → General updates when you come back to the app.
 
 ## After an update
 
-Release builds are ad-hoc signed, so every new version has a new code signature and macOS may silently stop trusting the old grant: the switch still looks on, but minimize/close do nothing. Fix it by turning the switch off and on, or reset and grant again:
+Since 0.2.0 every release is signed with the same certificate, so the grant survives updates. Coming from 0.1.0 (ad-hoc signed), macOS may silently stop trusting the old grant: the switch still looks on, but minimize/close do nothing and the app keeps asking. Fix it once by resetting and granting again:
 
 ```bash
 tccutil reset Accessibility com.padina.window-organizer
