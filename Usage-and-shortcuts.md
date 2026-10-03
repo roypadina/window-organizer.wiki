@@ -33,7 +33,16 @@ One row per action: pick the key and toggle the modifiers (⌃ ⌥ ⇧ ⌘). A s
 
 ### Apps
 
-Lists running apps with a rule per app:
+Lists running apps with their icon, whether the actions currently target them, and a rule per app.
+
+- **Search** by app name or bundle identifier.
+- **Kind**: *Dock & menu bar apps* (default), *Dock apps*, *Menu bar apps*, *Background processes*, or *All processes*.
+- **Developer**: *Apple* (`com.apple.*`) or *Third-party*.
+- **Status**: *Targeted* (the actions will hit it now), *Skipped*, or *Has a rule*.
+
+Filters combine; the footer shows how many of the running apps match.
+
+Rules:
 
 - **Default**: follow the built-in rules (see [FAQ → Which apps are targeted?](FAQ#which-apps-are-targeted)).
 - **Include**: always target this app, even if it is skipped by default (for example Finder).
