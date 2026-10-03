@@ -32,3 +32,9 @@ brew install --cask roypadina/tap/window-organizer
 | Force quit apps | Terminates immediately (`forceTerminate`), after a confirmation | No |
 
 Requires **macOS 14 Sonoma or newer**. No network access, no analytics.
+
+## Support
+
+If Window Organizer clears your desktop in one keystroke, you can support its development — it's optional and always appreciated.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)
