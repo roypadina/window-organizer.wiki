@@ -14,6 +14,7 @@ brew install --cask roypadina/tap/window-organizer
 - **[Troubleshooting](Troubleshooting)**: icon missing, shortcuts not firing, windows not minimizing.
 - **[FAQ](FAQ)**: which apps are targeted, Spaces, safety, save dialogs.
 - **[Building from source](Building-from-source)**: SwiftPM, tests, `package_app.sh`, signing, release zip.
+- **[Feature requests and contributing](Feature-requests-and-contributing)**: how to ask, supporters first, PR rules.
 
 ## Quick start
 
