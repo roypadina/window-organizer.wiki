@@ -6,6 +6,7 @@
 - **The notch.** On MacBooks with a notch, items that don't fit are hidden behind it. Quit a few menu bar apps or use a menu bar manager.
 - **macOS menu bar settings.** On recent macOS versions check System Settings → Menu Bar and make sure Window Organizer is allowed.
 - **It isn't running.** `pgrep -fl "Window Organizer"`. Open it again from `/Applications`.
+- **Shortcuts still work with the icon hidden.** Open Window Organizer again from Applications or Raycast to get Settings, or reopen the Welcome Guide from Settings → General.
 
 ## Minimize / close do nothing
 

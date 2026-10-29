@@ -39,7 +39,7 @@ Signs the same way and writes `dist/Window-Organizer.zip` plus its SHA-256, the 
 
 ## `swift run`
 
-`swift run WindowOrganizerApp` is fine for quick checks, but it is not a bundled app: it has no bundled icons (falls back to an SF Symbol), and Accessibility and Launch at Login behave differently. Use the packaged app for real testing.
+`swift run WindowOrganizerApp` is fine for quick checks, but it is not a bundled app: it has no bundled icons (falls back to an SF Symbol), and Accessibility and Open at Login behave differently. Use the packaged app for real testing.
 
 ## Contributing
 

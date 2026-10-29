@@ -25,9 +25,9 @@ xattr -dr com.apple.quarantine "/Applications/Window Organizer.app"
 
 Then grant Accessibility: see [Permissions](Permissions).
 
-## Launch at Login
+## Open at Login
 
-Settings… → General → **Launch at Login**. It uses the native login item API (`SMAppService`), so it shows up in System Settings → General → Login Items.
+Settings… → General → **Open at Login**. It uses the native login item API (`SMAppService`), so it shows up in System Settings → General → Login Items.
 
 ## Upgrade
 

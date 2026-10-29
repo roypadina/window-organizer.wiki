@@ -13,10 +13,14 @@ Window Organizer lives in the menu bar. Every action works from a global shortcu
 
 ## Menu bar menu
 
-- **Minimize All Windows**, **Close All Windows**, **Quit Apps**
+- **Grant Accessibility Access…**: shown at the top only until access is granted.
+- **Minimize All Windows**, **Close All Windows**, **Quit Apps**, with your recorded shortcuts shown next to them.
 - **Force Quit Apps…**
-- **Settings…**
-- **Quit Window Organizer**
+- **Settings…** (⌘,)
+- **About Window Organizer**, **Support on Ko-fi ☕**
+- **Quit Window Organizer** (⌘Q)
+
+Settings and About open in front of other apps and show a Dock icon while they are open; ⌘W closes them. Opening Window Organizer again from Applications or Raycast opens Settings, which is the way in when the menu bar icon is hidden.
 
 ## Settings
 
@@ -52,7 +56,7 @@ Rules are stored by bundle identifier, so they survive restarts of the app.
 
 ### General
 
-- **Launch at Login**
+- **Open at Login**: shows the real system state, and does not re-add a login item you removed in System Settings. **Allow in Login Items…** appears when macOS needs your approval.
 - **Accessibility**: live status; **Grant Access…** when missing. It flips to Granted on its own a moment after you enable it in System Settings.
 - **Last action**: the result of the last action.
-- **About**: version, GitHub and Ko-fi links.
+- **About**: version, **About Window Organizer…**, **Welcome Guide…** (the first-launch window: what the app does, your shortcuts, the Accessibility step) and Ko-fi.
