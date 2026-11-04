@@ -24,4 +24,4 @@ Then open Window Organizer and grant Accessibility again.
 
 ## What it does not need
 
-No Screen Recording, no Automation (Apple Events), no network, no Full Disk Access.
+No Screen Recording, no Automation (Apple Events), no network except the update check (and only if you allow it when asked), no Full Disk Access.

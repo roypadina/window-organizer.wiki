@@ -31,6 +31,8 @@ Settings… → General → **Open at Login**. It uses the native login item API
 
 ## Upgrade
 
+Window Organizer 0.4.0 and later ask once whether to check for updates automatically; with your yes they check once a day and ask before installing a new version. Check by hand with **Check for Updates…** in the About window or Settings → About. An update installed this way needs no `xattr` step, and the Accessibility grant survives it (same signature).
+
 ```bash
 brew upgrade --cask window-organizer
 ```

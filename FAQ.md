@@ -25,7 +25,7 @@ The default scope is the windows on the current Space and displays. *All Spaces 
 
 ## Does it collect data or need the network?
 
-No. It makes no network connections. Preferences stay in the defaults domain `com.padina.window-organizer`.
+No data collection. Its only network use is the update check, and only with your permission: it asks once (on its second launch) whether to check for updates automatically; with your yes it checks once a day by downloading the release feed from GitHub, which sends nothing about you. Preferences stay in the defaults domain `com.padina.window-organizer`.
 
 ## Why isn't it notarized?
 
