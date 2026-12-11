@@ -2,7 +2,11 @@
 
 Window Organizer is built by one person, in the evenings, and shaped by what people ask for. Here is how to ask, and how to help.
 
-## Request a feature
+## From the app (quickest)
+
+Pick **Report a Bug…** or **Request a Feature…** in the Window Organizer menu. Write it in the app and it becomes a public GitHub issue, no GitHub account needed. You choose whether to include the app and macOS version, Accessibility state and action scope. Now and then, after a bulk action, a small card asks the same; **Don't Ask Again** stops it for good.
+
+## Request a feature on GitHub
 
 1. Search the [open requests](https://github.com/roypadina/window-organizer/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) first. If your idea is there, add a 👍 and a comment with your use case.
 2. Otherwise [open a feature request](https://github.com/roypadina/window-organizer/issues/new?template=feature_request.yml). Say what you're trying to do and where Window Organizer gets in the way; that matters more than the exact feature.

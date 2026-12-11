@@ -32,7 +32,7 @@ brew install --cask roypadina/tap/window-organizer
 | Quit apps | Asks each app to quit normally (`NSRunningApplication.terminate`) | No |
 | Force quit apps | Terminates immediately (`forceTerminate`), after a confirmation | No |
 
-**Requirements:** macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary). No analytics; the only network access is the update check, with your permission.
+**Requirements:** macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary). Anonymous usage data, once a day and easy to turn off; the update check, with your permission; and bug reports you choose to send. See [Privacy](https://github.com/roypadina/window-organizer#privacy).
 
 ## Support
 
